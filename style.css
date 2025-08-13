@@ -1,0 +1,118 @@
+*body {
+  font-family: 'Inter', sans-serif;
+  color: #333;
+  line-height: 1.6;
+}
+
+h1, h2, h5, h6 {
+  font-weight: bold;
+}
+
+/* Navbar */
+.navbar {
+  padding: 15px 0;
+}
+
+.navbar-brand {
+  font-size: 1.3rem;
+}
+
+.btn-green {
+  background-color: #28a745;
+  color: #fff;
+  border: none;
+}
+
+.btn-green:hover {
+  background-color: #218838;
+}
+
+/* Hero Section */
+.hero-section {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero-section p {
+  max-width: 700px;
+  margin: auto;
+}
+
+.hero-section img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Trusted Section */
+.trusted-section img {
+  max-height: 50px;
+  margin: 10px;
+  filter: grayscale(100%);
+  transition: filter 0.3s ease;
+}
+
+.trusted-section img:hover {
+  filter: grayscale(0%);
+}
+
+/* Why Section */
+.why-section {
+  background-color: #111;
+  color: #fff;
+  padding: 60px 20px;
+}
+
+.why-section h5 {
+  margin-bottom: 15px;
+}
+
+/* Accurate Valuations Section */
+.accurate-section img {
+  max-width: 100%;
+  border-radius: 8px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive Media Queries */
+
+/* Tablets */
+@media (max-width: 992px) {
+  .hero-section {
+    padding: 60px 15px;
+  }
+
+  .trusted-section img {
+    max-height: 40px;
+  }
+
+  .col {
+    padding: 40px 15px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 570px) {
+  .hero-section {
+    padding: 40px 10px;
+  }
+
+  .hero-section h1 {
+    font-size: 1.5rem;
+  }
+
+  .hero-section p {
+    font-size: 0.95rem;
+  }
+
+  .col img {
+    max-height: 30px;
+  }
+
+  .why-section .col-md-4 {
+    margin-bottom: 30px;
+  }
+
+  .accurate-section h6 {
+    font-size: 1rem;
+  }
+}
